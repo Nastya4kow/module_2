@@ -6,6 +6,7 @@
     <title>Название сайта</title>
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/img/image03.png" type="image/png">
 </head>
 <body>
     <nav class="navbar bg-body-tertiary">
